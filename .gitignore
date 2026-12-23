@@ -1,0 +1,33 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 临时/调试文件（各类分析脚本、预览页、截图、试听）
+*.mjs
+*.b64
+*_shot*.png
+*_shot*.miora
+*.miora
+_试听/
+预览截图/
+fonts-preview/
+clickpage-*.html
+choose-preview.html
+font-preview*.html
+mobile-test.html
+snow-*.html
+view-shot.html
+圣诞树_手机版*.html
+clickpage-shot.png
+
+# 参考资料/设计素材（体积大，仅本地保留，不纳入代码存档）
+参考/
+色彩确认/
+
+# 备份文件
+*.bak
+*.orig
+
+# 系统文件
+.DS_Store
+Thumbs.db
