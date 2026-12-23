@@ -7,11 +7,11 @@
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
     <title>Merry Christmas</title>
-    <link rel="preload" href="/fonts/LobsterTwo-Bold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/ZCOOL-KuaiLe.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/LobsterTwo-Bold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/ZCOOL-KuaiLe.woff2" as="font" type="font/woff2" crossorigin />
     <style>
-      @font-face { font-family: 'Lobster Two'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/LobsterTwo-Bold.woff2') format('woff2'); }
-      @font-face { font-family: 'ZCOOL KuaiLe'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/ZCOOL-KuaiLe.woff2') format('woff2'); }
+      @font-face { font-family: 'Lobster Two'; font-style: normal; font-weight: 700; font-display: swap; src: url('./fonts/LobsterTwo-Bold.woff2') format('woff2'); }
+      @font-face { font-family: 'ZCOOL KuaiLe'; font-style: normal; font-weight: 400; font-display: swap; src: url('./fonts/ZCOOL-KuaiLe.woff2') format('woff2'); }
       /* 原生秒开层：纯 HTML+CSS，浏览器解析第一帧即渲染，掩盖 React 加载前的黑屏 */
       html, body { margin: 0; height: 100%; background: #0B0B10; overflow: hidden; }
       #boot-screen {
@@ -93,7 +93,7 @@
 
     <script>
       // BGM：点 YES 后自动播放 + 循环（浏览器要求首次播放必须由用户交互触发）
-      var bgm = new Audio('/bgm.m4a');
+      var bgm = new Audio('./bgm.m4a');
       bgm.loop = true;
       bgm.volume = 0.55;
       bgm.preload = 'auto';

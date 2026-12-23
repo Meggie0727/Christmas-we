@@ -4,7 +4,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url('/fonts/LobsterTwo-Bold.woff2') format('woff2');
+  src: url('./fonts/LobsterTwo-Bold.woff2') format('woff2');
 }
 
 /* 站酷快乐体（拍立得文案用，圆润可爱，外链 public/fonts） */
@@ -13,7 +13,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url('/fonts/ZCOOL-KuaiLe.woff2') format('woff2');
+  src: url('./fonts/ZCOOL-KuaiLe.woff2') format('woff2');
 }
 
 html, body, #root {
