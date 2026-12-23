@@ -67,11 +67,11 @@ const CAPTIONS = [
 const _polaroidRedraws = [];
 
 function makePolaroidTexture(i) {
-  const W = 768; // 横图：宽（2 倍分辨率，放大更清晰）
-  const H = 544; // 高（约 1.41 : 1）
-  const border = 28; // 白边
+  const W = 2048; // 横图：宽（高分辨率，手机 Retina 屏清晰）
+  const H = 1451; // 高（约 1.41 : 1）
+  const border = 75; // 白边
   const pw = W - border * 2; // 照片区宽
-  const ph = H - border - 68; // 照片区高（底部留白边写字）
+  const ph = H - border - 181; // 照片区高（底部留白边写字）
   const px = border;
   const py = border;
 
@@ -107,10 +107,10 @@ function makePolaroidTexture(i) {
     ctx.restore();
     // 下边框文案：靠左对齐、站酷快乐体（圆润可爱）
     ctx.fillStyle = '#4a4a4a';
-    ctx.font = "28px 'ZCOOL KuaiLe', 'Segoe Script', cursive";
+    ctx.font = "75px 'ZCOOL KuaiLe', 'Segoe Script', cursive";
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
-    ctx.fillText(CAPTIONS[i], border, H - 40);
+    ctx.fillText(CAPTIONS[i], border, H - 107);
     tex.needsUpdate = true;
   };
   _polaroidRedraws.push(draw);
@@ -775,7 +775,7 @@ export default function TreeScene({ theme: themeKey }) {
         for (const redraw of _polaroidRedraws) redraw();
       });
       // 字体其实已就绪时,上面的 ready 会立即 resolve；额外再主动试探一次「ZCOOL KuaiLe」
-      document.fonts.load("28px 'ZCOOL KuaiLe'").then(() => {
+      document.fonts.load("75px 'ZCOOL KuaiLe'").then(() => {
         for (const redraw of _polaroidRedraws) redraw();
       });
     }
