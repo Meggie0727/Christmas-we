@@ -42,12 +42,12 @@ function makeGlowTexture() {
   return tex;
 }
 
-// 圣诞主题拍立得照片：横图白边卡片，照片区加载真实照片（photos/photoN.png）
+// 圣诞主题拍立得照片：横图白边卡片，照片区加载真实照片（photos/photoN.jpg）
 // 预加载 8 张真实照片，避免重复创建 Image
 const _photoImgs = [];
 for (let i = 0; i < PHOTO_COUNT; i++) {
   const img = new Image();
-  img.src = `photos/photo${i}.png`;
+  img.src = `photos/photo${i}.jpg`;
   _photoImgs.push(img);
 }
 
@@ -100,8 +100,8 @@ function makePolaroidTexture(i) {
       const dy = py + (ph - dh) / 2;
       ctx.drawImage(img, dx, dy, dw, dh);
     } else {
-      // 未加载完成：占位深色
-      ctx.fillStyle = '#1a1f2e';
+      // 未加载完成：占位浅米白（与拍立得白边一致，避免黑块观感）
+      ctx.fillStyle = '#E8E4DA';
       ctx.fillRect(px, py, pw, ph);
     }
     ctx.restore();
