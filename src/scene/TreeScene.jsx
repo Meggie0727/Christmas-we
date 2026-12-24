@@ -736,8 +736,8 @@ export default function TreeScene({ theme: themeKey }) {
         loaded++;
         if (loaded >= 2) setBgReady(true);
       };
-      // 横屏背景图
-      const imgUrl = new URL('../assets/bg-sakura.webp', import.meta.url).href;
+      // 横屏背景图（public 独立文件，不与 HTML 内联，加速首屏）
+      const imgUrl = './bg-sakura.webp';
       const img = new Image();
       img.src = imgUrl;
       img.onload = () => {
@@ -749,8 +749,8 @@ export default function TreeScene({ theme: themeKey }) {
         // 纹理就绪后，交给 resize() 按当前窗口方向应用
         if (typeof resize === 'function') resize();
       };
-      // 手机竖屏背景图
-      const mobUrl = new URL('../assets/bg-mobile.webp', import.meta.url).href;
+      // 手机竖屏背景图（public 独立文件，不与 HTML 内联，加速首屏）
+      const mobUrl = './bg-mobile.webp';
       const mobImg = new Image();
       mobImg.src = mobUrl;
       mobImg.onload = () => {
